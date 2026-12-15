@@ -1,0 +1,65 @@
+{
+  "video_content": {
+    "short_id": "scoQbJZ",
+    "title": "سریال پوست شیر",
+    "type": "series",
+    "year": 1401,
+    "rate": 93,
+    "imdb_rank_percent": 82,
+    "original_name": "The Lion Skin",
+    "age_restriction": "fifteen",
+    "summary": "<strong>پوست شیر</strong>",
+    "similarities": {
+      "configuration": {
+        "items": [
+          {
+            "video_content": {
+              "short_id": "scLyEOo",
+              "title": "رادیو نت: پوست شیر- فصل ۱",
+              "type": "single_video",
+              "year": 1401,
+              "rate": 85,
+              "imdb_rank_percent": 0,
+              "original_name": "Radio Net",
+              "duration": "00:35:16",
+              "age_restriction": "fifteen"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "series": {
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "short_id": "scnA7yr",
+            "title": "سریال پوست شیر- فصل 1 قسمت 1",
+            "rate": 85,
+            "original_name": "The Lion Skin- S01 E01",
+            "duration": "01:17:07",
+            "episode": 1
+          }
+        ]
+      }
+    ]
+  },
+  "cast": [
+    {
+      "role": "کارگردان",
+      "artists": [
+        "جمشید محمودی"
+      ]
+    },
+    {
+      "role": "بازیگر",
+      "artists": [
+        "شهاب حسینی",
+        "هادی حجازی\u200cفر",
+        "پانته\u200cآ بهرام"
+      ]
+    }
+  ]
+}
